@@ -1,0 +1,20 @@
+{
+  "name": "aicv_python",
+  "package": "aicv-python",
+  "version": "1.0.0",
+  "title": "مكتبة aicv_python للغة APL",
+  "description": "مكتبة aicv للغة APL. كلمات عربية للغة APL تلف حزمة aicv.",
+  "entry": "aicv_python_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "aicv-python"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "aicv_python"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-aicv_python"
+}
